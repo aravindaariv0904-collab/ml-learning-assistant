@@ -1257,16 +1257,16 @@
         "Executive Project Defense"
       ],
       "status": "completed",
-      "completed_at": "2026-12-17T15:57:51.828307+00:00",
+      "completed_at": "2026-12-18T15:54:58.138728+00:00",
       "delivery_record": {
-        "timestamp": "2026-12-17T15:57:51.828307+00:00",
+        "timestamp": "2026-12-18T15:54:58.138728+00:00",
         "validation_badge": "VERIFIED (0 errors)",
         "validation_passed": true,
         "drive_links": {
           "pptx_view_url": "",
           "md_view_url": ""
         },
-        "calendar_event_id": "f92vpdmchoov6jvpkvh6biuptk",
+        "calendar_event_id": "pj9k5609qihtih6v2dlvp57ln0",
         "email_status": "simulated",
         "slack_status": "error",
         "artifacts": {
@@ -1584,6 +1584,12 @@
       "day": 30,
       "title": "Revision and Project Presentation",
       "timestamp": "2026-12-17T15:57:51.828307+00:00",
+      "status": "success"
+    },
+    {
+      "day": 30,
+      "title": "Revision and Project Presentation",
+      "timestamp": "2026-12-18T15:54:58.138728+00:00",
       "status": "success"
     }
   ]
